@@ -477,9 +477,9 @@ with st.sidebar:
 
     gemini_model = st.segmented_control(
         "Gemini model",
-        options=["gemini-2.5-flash", "gemini-2.5-pro"],
-        default="gemini-2.5-flash",
-    ) or "gemini-2.5-flash"
+    options=["gemini-3.5-flash-lite", "gemini-3.8-flash"],
+    default="gemini-3.5-flash-lite",
+) or "gemini-3.5-flash-lite"
 
     survey_style = st.selectbox(
         "Survey writing style",

@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "description": "Fixed retrieval evaluation set for the AI Research Literature Survey Generator. The corpus is 32 arXiv abstracts (metadata only, CC0-style arXiv terms) cached here so the evaluation runs offline and stays reproducible. Ten queries were labelled by one annotator from titles and abstracts: a paper is relevant when its main contribution addresses the query. Labels are coarse and single-annotator; the numbers are indicative, not a benchmark.",
+  "k": 5,
+  "labelled_by": "single annotator (title + abstract screening)",
+  "corpus": [
+    {
+      "openalex_id": "http://arxiv.org/abs/2307.12114",
+      "title": "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+      "authors": "Yanis Labrak, Mickael Rouvier, Richard Dufour",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2307.12114",
+      "abstract": "We evaluate four state-of-the-art instruction-tuned large language models (LLMs) -- ChatGPT, Flan-T5 UL2, Tk-Instruct, and Alpaca -- on a set of 13 real-world clinical and biomedical natural language processing (NLP) tasks in English, such as named-entity recognition (NER), question-answering (QA), relation extraction (RE), etc. Our overall results demonstrate that the evaluated LLMs begin to approach performance of state-of-the-art models in zero- and few-shot scenarios for most tasks, and particularly well for the QA task, even though they have never seen examples from these tasks before. However, we observed that the classification and RE tasks perform below what can be achieved with a specifically trained model for the medical field, such as PubMedBERT. Finally, we noted that no LLM outperforms all the others on all the studied tasks, with some models being better suited for certain tasks than others."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2302.04725",
+      "title": "Lightweight Transformers for Clinical Natural Language Processing",
+      "authors": "Omid Rohanian, Mohammadmahdi Nouriborji, Hannah Jauncey, Samaneh Kouchaki, ISARIC Clinical Characterisation Group, et al.",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2302.04725",
+      "abstract": "Specialised pre-trained language models are becoming more frequent in NLP since they can potentially outperform models trained on generic texts. BioBERT and BioClinicalBERT are two examples of such models that have shown promise in medical NLP tasks. Many of these models are overparametrised and resource-intensive, but thanks to techniques like Knowledge Distillation (KD), it is possible to create smaller versions that perform almost as well as their larger counterparts. In this work, we specifically focus on development of compact language models for processing clinical texts (i.e. progress notes, discharge summaries etc). We developed a number of efficient lightweight clinical transformers using knowledge distillation and continual learning, with the number of parameters ranging from 15 million to 65 million. These models performed comparably to larger models such as BioBERT and ClinicalBioBERT and significantly outperformed other compact models trained on general or biomedical data. Our extensive evaluation was done across several standard datasets and covered a wide range of clinical text-mining tasks, including Natural Language Inference, Relation Extraction, Named Entity Recognition, and Sequence Classification. To our knowledge, this is the first comprehensive study specifically focused on creating efficient and compact transformers for clinical NLP tasks. The models and code used in this study can be found on our Huggingface profile at https://huggingface.co/nlpie and Github page at https://github.com/nlpie-research/Lightweight-Clinical-Transformers, respectively, promoting reproducibility of our results."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2210.12770",
+      "title": "Exploring the Value of Pre-trained Language Models for Clinical Named Entity Recognition",
+      "authors": "Samuel Belkadi, Lifeng Han, Yuping Wu, Goran Nenadic",
+      "year": 2022,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2210.12770",
+      "abstract": "The practice of fine-tuning Pre-trained Language Models (PLMs) from general or domain-specific data to a specific task with limited resources, has gained popularity within the field of natural language processing (NLP). In this work, we re-visit this assumption and carry out an investigation in clinical NLP, specifically Named Entity Recognition on drugs and their related attributes. We compare Transformer models that are trained from scratch to fine-tuned BERT-based LLMs namely BERT, BioBERT, and ClinicalBERT. Furthermore, we examine the impact of an additional CRF layer on such models to encourage contextual learning. We use n2c2-2018 shared task data for model development and evaluations. The experimental outcomes show that 1) CRF layers improved all language models; 2) referring to BIO-strict span level evaluation using macro-average F1 score, although the fine-tuned LLMs achieved 0.83+ scores, the TransformerCRF model trained from scratch achieved 0.78+, demonstrating comparable performances with much lower cost - e.g. with 39.80\\% less training parameters; 3) referring to BIO-strict span-level evaluation using weighted-average F1 score, ClinicalBERT-CRF, BERT-CRF, and TransformerCRF exhibited lower score differences, with 97.59\\%/97.44\\%/96.84\\% respectively. 4) applying efficient training by down-sampling for better data distribution further reduced the training cost and need for data, while maintaining similar scores - i.e. around 0.02 points lower compared to using the full dataset. Our models will be hosted at \\url{https://github.com/HECTA-UoM/TransformerCRF}"
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2501.07653",
+      "title": "Large Language Models for Interpretable Mental Health Diagnosis",
+      "authors": "Brian Hyeongseok Kim, Chao Wang",
+      "year": 2025,
+      "citations": 0,
+      "venue": "arXiv (cs.AI)",
+      "url": "http://arxiv.org/abs/2501.07653",
+      "abstract": "We propose a clinical decision support system (CDSS) for mental health diagnosis that combines the strengths of large language models (LLMs) and constraint logic programming (CLP). Having a CDSS is important because of the high complexity of diagnostic manuals used by mental health professionals and the danger of diagnostic errors. Our CDSS is a software tool that uses an LLM to translate diagnostic manuals to a logic program and solves the program using an off-the-shelf CLP engine to query a patient's diagnosis based on the encoded rules and provided data. By giving domain experts the opportunity to inspect the LLM-generated logic program, and making modifications when needed, our CDSS ensures that the diagnosis is not only accurate but also interpretable. We experimentally compare it with two baseline approaches of using LLMs: diagnosing patients using the LLM-only approach, and using the LLM-generated logic program but without expert inspection. The results show that, while LLMs are extremely useful in generating candidate logic programs, these programs still require expert inspection and modification to guarantee faithfulness to the official diagnostic manuals. Additionally, ethical concerns arise from the direct use of patient data in LLMs, underscoring the need for a safer hybrid approach like our proposed method."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2306.09265",
+      "title": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+      "authors": "Peng Xu, Wenqi Shao, Kaipeng Zhang, Peng Gao, Shuo Liu, et al.",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2306.09265",
+      "abstract": "Large Vision-Language Models (LVLMs) have recently played a dominant role in multimodal vision-language learning. Despite the great success, it lacks a holistic evaluation of their efficacy. This paper presents a comprehensive evaluation of publicly available large multimodal models by building a LVLM evaluation Hub (LVLM-eHub). Our LVLM-eHub consists of $8$ representative LVLMs such as InstructBLIP and MiniGPT-4, which are thoroughly evaluated by a quantitative capability evaluation and an online arena platform. The former evaluates $6$ categories of multimodal capabilities of LVLMs such as visual question answering and embodied artificial intelligence on $47$ standard text-related visual benchmarks, while the latter provides the user-level evaluation of LVLMs in an open-world question-answering scenario. The study reveals several innovative findings. First, instruction-tuned LVLM with massive in-domain data such as InstructBLIP heavily overfits many existing tasks, generalizing poorly in the open-world scenario. Second, instruction-tuned LVLM with moderate instruction-following data may result in object hallucination issues (i.e., generate objects that are inconsistent with target images in the descriptions). It either makes the current evaluation metric such as CIDEr for image captioning ineffective or generates wrong answers. Third, employing a multi-turn reasoning evaluation framework can mitigate the issue of object hallucination, shedding light on developing an effective pipeline for LVLM evaluation. The findings provide a foundational framework for the conception and assessment of innovative strategies aimed at enhancing zero-shot multimodal techniques. Our LVLM-eHub will be available at https://github.com/OpenGVLab/Multi-Modality-Arena"
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1206.0021",
+      "title": "Clinical Productivity System - A Decision Support Model",
+      "authors": "Casey C. Bennett",
+      "year": 2012,
+      "citations": 0,
+      "venue": "arXiv (cs.DB)",
+      "url": "http://arxiv.org/abs/1206.0021",
+      "abstract": "Purpose: This goal of this study was to evaluate the effects of a data-driven clinical productivity system that leverages Electronic Health Record (EHR) data to provide productivity decision support functionality in a real-world clinical setting. The system was implemented for a large behavioral health care provider seeing over 75,000 distinct clients a year. Design/methodology/approach: The key metric in this system is a \"VPU\", which simultaneously optimizes multiple aspects of clinical care. The resulting mathematical value of clinical productivity was hypothesized to tightly link the organization's performance to its expectations and, through transparency and decision support tools at the clinician level, affect significant changes in productivity, quality, and consistency relative to traditional models of clinical productivity. Findings: In only 3 months, every single variable integrated into the VPU system showed significant improvement, including a 30% rise in revenue, 10% rise in clinical percentage, a 25% rise in treatment plan completion, a 20% rise in case rate eligibility, along with similar improvements in compliance/audit issues, outcomes collection, access, etc. Practical implications: A data-driven clinical productivity system employing decision support functionality is effective because of the impact on clinician behavior relative to traditional clinical productivity systems. Critically, the model is also extensible to integration with outcomes-based productivity. Originality/Value: EHR's are only a first step - the problem is turning that data into useful information. Technology can leverage the data in order to produce actionable information that can inform clinical practice and decision-making. Without additional technology, EHR's are essentially just copies of paper-based records stored in electronic form."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2310.18361",
+      "title": "Clinical Decision Support System for Unani Medicine Practitioners",
+      "authors": "Haider Sultan, Hafiza Farwa Mahmood, Noor Fatima, Marriyam Nadeem, Talha Waheed",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.AI)",
+      "url": "http://arxiv.org/abs/2310.18361",
+      "abstract": "Like other fields of Traditional Medicines, Unani Medicines have been found as an effective medical practice for ages. It is still widely used in the subcontinent, particularly in Pakistan and India. However, Unani Medicines Practitioners are lacking modern IT applications in their everyday clinical practices. An Online Clinical Decision Support System may address this challenge to assist apprentice Unani Medicines practitioners in their diagnostic processes. The proposed system provides a web-based interface to enter the patient's symptoms, which are then automatically analyzed by our system to generate a list of probable diseases. The system allows practitioners to choose the most likely disease and inform patients about the associated treatment options remotely. The system consists of three modules: an Online Clinical Decision Support System, an Artificial Intelligence Inference Engine, and a comprehensive Unani Medicines Database. The system employs advanced AI techniques such as Decision Trees, Deep Learning, and Natural Language Processing. For system development, the project team used a technology stack that includes React, FastAPI, and MySQL. Data and functionality of the application is exposed using APIs for integration and extension with similar domain applications. The novelty of the project is that it addresses the challenge of diagnosing diseases accurately and efficiently in the context of Unani Medicines principles. By leveraging the power of technology, the proposed Clinical Decision Support System has the potential to ease access to healthcare services and information, reduce cost, boost practitioner and patient satisfaction, improve speed and accuracy of the diagnostic process, and provide effective treatments remotely. The application will be useful for Unani Medicines Practitioners, Patients, Government Drug Regulators, Software Developers, and Medical Researchers."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2603.10027",
+      "title": "A Governance and Evaluation Framework for Deterministic, Rule-Based Clinical Decision Support in Empiric Antibiotic Prescribing",
+      "authors": "Francisco Jos\u00e9 G\u00e1rate, Paloma Chausa, Diego Moreno, Judit L\u00f3pez Luque, Vicens D\u00edaz-Brito, et al.",
+      "year": 2026,
+      "citations": 0,
+      "venue": "arXiv (cs.CY)",
+      "url": "http://arxiv.org/abs/2603.10027",
+      "abstract": "Empiric antibiotic prescribing in high-risk clinical contexts often requires decision making under conditions of incomplete information, where inappropriate coverage or unjustified escalation may compromise safety and antimicrobial stewardship. While clinical decision-support systems have been proposed to assist in this process, many approaches lack explicit governance and evaluation mechanisms defining scope, abstention conditions, recommendation permissibility, and expected system behavior. This work specifies a governance and evaluation framework for deterministic clinical decision-support systems operating under explicitly constrained scope. Deterministic behavior is adopted to ensure that identical inputs yield identical outputs, supporting transparency, auditability, and conservative decision support in high-risk prescribing contexts. The framework treats governance as a first-class design component, separating clinical decision logic from rule-based mechanisms that determine whether a recommendation may be issued. Explicit abstention, deterministic stewardship constraints, and exclusion rules are formalized as core constructs. The framework defines an evaluation methodology utilizing a fixed set of synthetic, mechanism-driven clinical cases with predefined expected behavior. This validation process focuses on behavioral alignment with specified rules rather than clinical effectiveness, predictive accuracy, or outcome optimization. Within this protocol, abstention is treated as a correct and intended outcome when governance conditions are not satisfied. The proposed framework provides a reproducible approach for specifying, governing, and inspecting deterministic clinical decision-support systems in empiric antibiotic prescribing contexts where transparency, auditability, and conservative behavior are prioritized."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1204.4927",
+      "title": "EHRs Connect Research and Practice: Where Predictive Modeling, Artificial Intelligence, and Clinical Decision Support Intersect",
+      "authors": "Casey Bennett, Tom Doub, Rebecca Selove",
+      "year": 2012,
+      "citations": 0,
+      "venue": "arXiv (cs.AI)",
+      "url": "http://arxiv.org/abs/1204.4927",
+      "abstract": "Objectives: Electronic health records (EHRs) are only a first step in capturing and utilizing health-related data - the challenge is turning that data into useful information. Furthermore, EHRs are increasingly likely to include data relating to patient outcomes, functionality such as clinical decision support, and genetic information as well, and, as such, can be seen as repositories of increasingly valuable information about patients' health conditions and responses to treatment over time. Methods: We describe a case study of 423 patients treated by Centerstone within Tennessee and Indiana in which we utilized electronic health record data to generate predictive algorithms of individual patient treatment response. Multiple models were constructed using predictor variables derived from clinical, financial and geographic data. Results: For the 423 patients, 101 deteriorated, 223 improved and in 99 there was no change in clinical condition. Based on modeling of various clinical indicators at baseline, the highest accuracy in predicting individual patient response ranged from 70-72% within the models tested. In terms of individual predictors, the Centerstone Assessment of Recovery Level - Adult (CARLA) baseline score was most significant in predicting outcome over time (odds ratio 4.1 + 2.27). Other variables with consistently significant impact on outcome included payer, diagnostic category, location and provision of case management services. Conclusions: This approach represents a promising avenue toward reducing the current gap between research and practice across healthcare, developing data-driven clinical decision support based on real-world populations, and serving as a component of embedded clinical artificial intelligences that \"learn\" over time."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2412.01233",
+      "title": "Best Practices for Large Language Models in Radiology",
+      "authors": "Christian Bluethgen, Dave Van Veen, Cyril Zakka, Katherine Link, Aaron Fanous, et al.",
+      "year": 2024,
+      "citations": 0,
+      "venue": "arXiv (cs.AI)",
+      "url": "http://arxiv.org/abs/2412.01233",
+      "abstract": "At the heart of radiological practice is the challenge of integrating complex imaging data with clinical information to produce actionable insights. Nuanced application of language is key for various activities, including managing requests, describing and interpreting imaging findings in the context of clinical data, and concisely documenting and communicating the outcomes. The emergence of large language models (LLMs) offers an opportunity to improve the management and interpretation of the vast data in radiology. Despite being primarily general-purpose, these advanced computational models demonstrate impressive capabilities in specialized language-related tasks, even without specific training. Unlocking the potential of LLMs for radiology requires basic understanding of their foundations and a strategic approach to navigate their idiosyncrasies. This review, drawing from practical radiology and machine learning expertise and recent literature, provides readers insight into the potential of LLMs in radiology. It examines best practices that have so far stood the test of time in the rapidly evolving landscape of LLMs. This includes practical advice for optimizing LLM characteristics for radiology practices along with limitations, effective prompting, and fine-tuning strategies."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2212.08228",
+      "title": "SADM: Sequence-Aware Diffusion Model for Longitudinal Medical Image Generation",
+      "authors": "Jee Seok Yoon, Chenghao Zhang, Heung-Il Suk, Jia Guo, Xiaoxiao Li",
+      "year": 2022,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2212.08228",
+      "abstract": "Human organs constantly undergo anatomical changes due to a complex mix of short-term (e.g., heartbeat) and long-term (e.g., aging) factors. Evidently, prior knowledge of these factors will be beneficial when modeling their future state, i.e., via image generation. However, most of the medical image generation tasks only rely on the input from a single image, thus ignoring the sequential dependency even when longitudinal data is available. Sequence-aware deep generative models, where model input is a sequence of ordered and timestamped images, are still underexplored in the medical imaging domain that is featured by several unique challenges: 1) Sequences with various lengths; 2) Missing data or frame, and 3) High dimensionality. To this end, we propose a sequence-aware diffusion model (SADM) for the generation of longitudinal medical images. Recently, diffusion models have shown promising results in high-fidelity image generation. Our method extends this new technique by introducing a sequence-aware transformer as the conditional module in a diffusion model. The novel design enables learning longitudinal dependency even with missing data during training and allows autoregressive generation of a sequence of images during inference. Our extensive experiments on 3D longitudinal medical images demonstrate the effectiveness of SADM compared with baselines and alternative methods. The code is available at https://github.com/ubc-tea/SADM-Longitudinal-Medical-Image-Generation."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2109.02722",
+      "title": "Automatic Landmarks Correspondence Detection in Medical Images with an Application to Deformable Image Registration",
+      "authors": "Monika Grewal, Jan Wiersma, Henrike Westerveld, Peter A. N. Bosman, Tanja Alderliesten",
+      "year": 2021,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2109.02722",
+      "abstract": "Purpose: Deformable Image Registration (DIR) can benefit from additional guidance using corresponding landmarks in the images. However, the benefits thereof are largely understudied, especially due to the lack of automatic landmark detection methods for three-dimensional (3D) medical images. Approach: We present a Deep Convolutional Neural Network (DCNN), called DCNN-Match, that learns to predict landmark correspondences in 3D images in a self-supervised manner. We trained DCNN-Match on pairs of Computed Tomography (CT) scans containing simulated deformations. We explored five variants of DCNN-Match that use different loss functions and assessed their effect on the spatial density of predicted landmarks and the associated matching errors. We also tested DCNN-Match variants in combination with the open-source registration software Elastix to assess the impact of predicted landmarks in providing additional guidance to DIR. Results: We tested our approach on lower-abdominal CT scans from cervical cancer patients: 121 pairs containing simulated deformations and 11 pairs demonstrating clinical deformations. The results showed significant improvement in DIR performance when landmark correspondences predicted by DCNN-Match were used in the case of simulated (p = $0e^0$) as well as clinical deformations (p = 0.030). We also observed that the spatial density of the automatic landmarks with respect to the underlying deformation affect the extent of improvement in DIR. Finally, DCNN-Match was found to generalize to Magnetic Resonance Imaging (MRI) scans without requiring retraining, indicating easy applicability to other datasets. Conclusions: DCNN-Match learns to predict landmark correspondences in 3D medical images in a self-supervised manner, which can improve DIR performance."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1905.02283",
+      "title": "Caveats in Generating Medical Imaging Labels from Radiology Reports",
+      "authors": "Tobi Olatunji, Li Yao, Ben Covington, Alexander Rhodes, Anthony Upton",
+      "year": 2019,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/1905.02283",
+      "abstract": "Acquiring high-quality annotations in medical imaging is usually a costly process. Automatic label extraction with natural language processing (NLP) has emerged as a promising workaround to bypass the need of expert annotation. Despite the convenience, the limitation of such an approximation has not been carefully examined and is not well understood. With a challenging set of 1,000 chest X-ray studies and their corresponding radiology reports, we show that there exists a surprisingly large discrepancy between what radiologists visually perceive and what they clinically report. Furthermore, with inherently flawed report as ground truth, the state-of-the-art medical NLP fails to produce high-fidelity labels."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2407.03548",
+      "title": "HiDiff: Hybrid Diffusion Framework for Medical Image Segmentation",
+      "authors": "Tao Chen, Chenhui Wang, Zhihao Chen, Yiming Lei, Hongming Shan",
+      "year": 2024,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2407.03548",
+      "abstract": "Medical image segmentation has been significantly advanced with the rapid development of deep learning (DL) techniques. Existing DL-based segmentation models are typically discriminative; i.e., they aim to learn a mapping from the input image to segmentation masks. However, these discriminative methods neglect the underlying data distribution and intrinsic class characteristics, suffering from unstable feature space. In this work, we propose to complement discriminative segmentation methods with the knowledge of underlying data distribution from generative models. To that end, we propose a novel hybrid diffusion framework for medical image segmentation, termed HiDiff, which can synergize the strengths of existing discriminative segmentation models and new generative diffusion models. HiDiff comprises two key components: discriminative segmentor and diffusion refiner. First, we utilize any conventional trained segmentation models as discriminative segmentor, which can provide a segmentation mask prior for diffusion refiner. Second, we propose a novel binary Bernoulli diffusion model (BBDM) as the diffusion refiner, which can effectively, efficiently, and interactively refine the segmentation mask by modeling the underlying data distribution. Third, we train the segmentor and BBDM in an alternate-collaborative manner to mutually boost each other. Extensive experimental results on abdomen organ, brain tumor, polyps, and retinal vessels segmentation datasets, covering four widely-used modalities, demonstrate the superior performance of HiDiff over existing medical segmentation algorithms, including the state-of-the-art transformer- and diffusion-based ones. In addition, HiDiff excels at segmenting small objects and generalizing to new datasets. Source codes are made available at https://github.com/takimailto/HiDiff."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1803.08691",
+      "title": "Deep learning and its application to medical image segmentation",
+      "authors": "Holger R. Roth, Chen Shen, Hirohisa Oda, Masahiro Oda, Yuichiro Hayashi, et al.",
+      "year": 2018,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/1803.08691",
+      "abstract": "One of the most common tasks in medical imaging is semantic segmentation. Achieving this segmentation automatically has been an active area of research, but the task has been proven very challenging due to the large variation of anatomy across different patients. However, recent advances in deep learning have made it possible to significantly improve the performance of image recognition and semantic segmentation methods in the field of computer vision. Due to the data driven approaches of hierarchical feature learning in deep learning frameworks, these advances can be translated to medical images without much difficulty. Several variations of deep convolutional neural networks have been successfully applied to medical images. Especially fully convolutional architectures have been proven efficient for segmentation of 3D medical images. In this article, we describe how to build a 3D fully convolutional network (FCN) that can process 3D images in order to produce automatic semantic segmentations. The model is trained and evaluated on a clinical computed tomography (CT) dataset and shows state-of-the-art performance in multi-organ segmentation."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2101.02323",
+      "title": "Diminishing Uncertainty within the Training Pool: Active Learning for Medical Image Segmentation",
+      "authors": "Vishwesh Nath, Dong Yang, Bennett A. Landman, Daguang Xu, Holger R. Roth",
+      "year": 2021,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2101.02323",
+      "abstract": "Active learning is a unique abstraction of machine learning techniques where the model/algorithm could guide users for annotation of a set of data points that would be beneficial to the model, unlike passive machine learning. The primary advantage being that active learning frameworks select data points that can accelerate the learning process of a model and can reduce the amount of data needed to achieve full accuracy as compared to a model trained on a randomly acquired data set. Multiple frameworks for active learning combined with deep learning have been proposed, and the majority of them are dedicated to classification tasks. Herein, we explore active learning for the task of segmentation of medical imaging data sets. We investigate our proposed framework using two datasets: 1.) MRI scans of the hippocampus, 2.) CT scans of pancreas and tumors. This work presents a query-by-committee approach for active learning where a joint optimizer is used for the committee. At the same time, we propose three new strategies for active learning: 1.) increasing frequency of uncertain data to bias the training data set; 2.) Using mutual information among the input images as a regularizer for acquisition to ensure diversity in the training dataset; 3.) adaptation of Dice log-likelihood for Stein variational gradient descent (SVGD). The results indicate an improvement in terms of data reduction by achieving full accuracy while only using 22.69 % and 48.85 % of the available data for each dataset, respectively."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2311.02115",
+      "title": "Towards objective and systematic evaluation of bias in artificial intelligence for medical imaging",
+      "authors": "Emma A. M. Stanley, Raissa Souza, Anthony Winder, Vedant Gulve, Kimberly Amador, et al.",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.CV)",
+      "url": "http://arxiv.org/abs/2311.02115",
+      "abstract": "Artificial intelligence (AI) models trained using medical images for clinical tasks often exhibit bias in the form of disparities in performance between subgroups. Since not all sources of biases in real-world medical imaging data are easily identifiable, it is challenging to comprehensively assess how those biases are encoded in models, and how capable bias mitigation methods are at ameliorating performance disparities. In this article, we introduce a novel analysis framework for systematically and objectively investigating the impact of biases in medical images on AI models. We developed and tested this framework for conducting controlled in silico trials to assess bias in medical imaging AI using a tool for generating synthetic magnetic resonance images with known disease effects and sources of bias. The feasibility is showcased by using three counterfactual bias scenarios to measure the impact of simulated bias effects on a convolutional neural network (CNN) classifier and the efficacy of three bias mitigation strategies. The analysis revealed that the simulated biases resulted in expected subgroup performance disparities when the CNN was trained on the synthetic datasets. Moreover, reweighing was identified as the most successful bias mitigation strategy for this setup, and we demonstrated how explainable AI methods can aid in investigating the manifestation of bias in the model using this framework. Developing fair AI models is a considerable challenge given that many and often unknown sources of biases can be present in medical imaging datasets. In this work, we present a novel methodology to objectively study the impact of biases and mitigation strategies on deep learning pipelines, which can support the development of clinical AI that is robust and responsible."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2304.04780",
+      "title": "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+      "authors": "Subrato Bharati, M. Rubaiyat Hossain Mondal, Prajoy Podder",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2304.04780",
+      "abstract": "Artificial intelligence (AI) models are increasingly finding applications in the field of medicine. Concerns have been raised about the explainability of the decisions that are made by these AI models. In this article, we give a systematic analysis of explainable artificial intelligence (XAI), with a primary focus on models that are currently being used in the field of healthcare. The literature search is conducted following the preferred reporting items for systematic reviews and meta-analyses (PRISMA) standards for relevant work published from 1 January 2012 to 02 February 2022. The review analyzes the prevailing trends in XAI and lays out the major directions in which research is headed. We investigate the why, how, and when of the uses of these XAI models and their implications. We present a comprehensive examination of XAI methodologies as well as an explanation of how a trustworthy AI can be derived from describing AI models for healthcare fields. The discussion of this work will contribute to the formalization of the XAI field."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1301.2158",
+      "title": "Artificial Intelligence Framework for Simulating Clinical Decision-Making: A Markov Decision Process Approach",
+      "authors": "Casey C. Bennett, Kris Hauser",
+      "year": 2013,
+      "citations": 0,
+      "venue": "arXiv (cs.AI)",
+      "url": "http://arxiv.org/abs/1301.2158",
+      "abstract": "In the modern healthcare system, rapidly expanding costs/complexity, the growing myriad of treatment options, and exploding information streams that often do not effectively reach the front lines hinder the ability to choose optimal treatment decisions over time. The goal in this paper is to develop a general purpose (non-disease-specific) computational/artificial intelligence (AI) framework to address these challenges. This serves two potential functions: 1) a simulation environment for exploring various healthcare policies, payment methodologies, etc., and 2) the basis for clinical artificial intelligence - an AI that can think like a doctor. This approach combines Markov decision processes and dynamic decision networks to learn from clinical data and develop complex plans via simulation of alternative sequential decision paths while capturing the sometimes conflicting, sometimes synergistic interactions of various components in the healthcare system. It can operate in partially observable environments (in the case of missing observations or data) by maintaining belief states about patient health status and functions as an online agent that plans and re-plans. This framework was evaluated using real patient data from an electronic health record. Such an AI framework easily outperforms the current treatment-as-usual (TAU) case-rate/fee-for-service models of healthcare (Cost per Unit Change: $189 vs. $497) while obtaining a 30-35% increase in patient outcomes. Tweaking certain model parameters further enhances this advantage, obtaining roughly 50% more improvement for roughly half the costs. Given careful design and problem formulation, an AI simulation framework can approximate optimal decisions even in complex and uncertain environments. Future work is described that outlines potential lines of research and integration of machine learning algorithms for personalized medicine."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2410.11896",
+      "title": "Study on the Helpfulness of Explainable Artificial Intelligence",
+      "authors": "Tobias Labarta, Elizaveta Kulicheva, Ronja Froelian, Christian Gei\u00dfler, Xenia Melman, et al.",
+      "year": 2024,
+      "citations": 0,
+      "venue": "arXiv (cs.HC)",
+      "url": "http://arxiv.org/abs/2410.11896",
+      "abstract": "Explainable Artificial Intelligence (XAI) is essential for building advanced machine learning-powered applications, especially in critical domains such as medical diagnostics or autonomous driving. Legal, business, and ethical requirements motivate using effective XAI, but the increasing number of different methods makes it challenging to pick the right ones. Further, as explanations are highly context-dependent, measuring the effectiveness of XAI methods without users can only reveal a limited amount of information, excluding human factors such as the ability to understand it. We propose to evaluate XAI methods via the user's ability to successfully perform a proxy task, designed such that a good performance is an indicator for the explanation to provide helpful information. In other words, we address the helpfulness of XAI for human decision-making. Further, a user study on state-of-the-art methods was conducted, showing differences in their ability to generate trust and skepticism and the ability to judge the rightfulness of an AI decision correctly. Based on the results, we highly recommend using and extending this approach for more objective-based human-centered user studies to measure XAI performance in an end-to-end fashion."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2310.00259",
+      "title": "AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models",
+      "authors": "Zouying Cao, Yifei Yang, XiaoJing Li, Hai Zhao",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2310.00259",
+      "abstract": "Large language models (LLMs) have gained broad applications across various domains but still struggle with hallucinations. Currently, hallucinations occur frequently in the generation of factual content and pose a great challenge to trustworthy LLMs. However, hallucination detection is hindered by the laborious and expensive manual annotation of hallucinatory content. Meanwhile, as different LLMs exhibit distinct types and rates of hallucination, the collection of hallucination datasets is inherently model-specific, which also increases the cost. To address this issue, this paper proposes a method called $\\textbf{AutoHall}$ for $\\underline{Auto}$matically constructing model-specific $\\underline{Hall}$ucination datasets based on existing fact-checking datasets. The empirical results reveal variations in hallucination proportions and types among different models. Moreover, we introduce a zero-resource and black-box hallucination detection method based on self-contradiction to recognize the hallucination in our constructed dataset, achieving superior detection performance compared to baselines. Further analysis on our dataset provides insight into factors that may contribute to LLM hallucinations. Our codes and datasets are publicly available at https://github.com/zouyingcao/AutoHall."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2506.22486",
+      "title": "Hallucination Detection with Small Language Models",
+      "authors": "Ming Cheung",
+      "year": 2025,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2506.22486",
+      "abstract": "Since the introduction of ChatGPT, large language models (LLMs) have demonstrated significant utility in various tasks, such as answering questions through retrieval-augmented generation. Context can be retrieved using a vectorized database, serving as a foundation for LLMs to generate responses. However, hallucinations in responses can undermine the reliability of LLMs in practical applications, and they are not easily detectable in the absence of ground truth, particularly in question-and-answer scenarios. This paper proposes a framework that integrates multiple small language models to verify responses generated by LLMs using the retrieved context from a vectorized database. By breaking down the responses into individual sentences and utilizing the probability of generating \"Yes\" tokens from the outputs of multiple models for a given set of questions, responses, and relevant context, hallucinations can be detected. The proposed framework is validated through experiments with real datasets comprising over 100 sets of questions, answers, and contexts, including responses with fully and partially correct sentences. The results demonstrate a 10\\% improvement in F1 scores for detecting correct responses compared to hallucinations, indicating that multiple small language models can be effectively employed for answer verification, providing a scalable and efficient solution for both academic and practical applications."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2403.18802",
+      "title": "Long-form factuality in large language models",
+      "authors": "Jerry Wei, Chengrun Yang, Xinying Song, Yifeng Lu, Nathan Hu, et al.",
+      "year": 2024,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2403.18802",
+      "abstract": "Large language models (LLMs) often generate content that contains factual errors when responding to fact-seeking prompts on open-ended topics. To benchmark a model's long-form factuality in open domains, we first use GPT-4 to generate LongFact, a prompt set comprising thousands of questions spanning 38 topics. We then propose that LLM agents can be used as automated evaluators for long-form factuality through a method which we call Search-Augmented Factuality Evaluator (SAFE). SAFE utilizes an LLM to break down a long-form response into a set of individual facts and to evaluate the accuracy of each fact using a multi-step reasoning process comprising sending search queries to Google Search and determining whether a fact is supported by the search results. Furthermore, we propose extending F1 score as an aggregated metric for long-form factuality. To do so, we balance the percentage of supported facts in a response (precision) with the percentage of provided facts relative to a hyperparameter representing a user's preferred response length (recall). Empirically, we demonstrate that LLM agents can outperform crowdsourced human annotators - on a set of ~16k individual facts, SAFE agrees with crowdsourced human annotators 72% of the time, and on a random subset of 100 disagreement cases, SAFE wins 76% of the time. At the same time, SAFE is more than 20 times cheaper than human annotators. We also benchmark thirteen language models on LongFact across four model families (Gemini, GPT, Claude, and PaLM-2), finding that larger language models generally achieve better long-form factuality. LongFact, SAFE, and all experimental code are available at https://github.com/google-deepmind/long-form-factuality."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2409.11353",
+      "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+      "authors": "Mengfei Liang, Archish Arun, Zekun Wu, Cristian Munoz, Jonathan Lutch, et al.",
+      "year": 2024,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2409.11353",
+      "abstract": "Hallucination, the generation of factually incorrect content, is a growing challenge in Large Language Models (LLMs). Existing detection and mitigation methods are often isolated and insufficient for domain-specific needs, lacking a standardized pipeline. This paper introduces THaMES (Tool for Hallucination Mitigations and EvaluationS), an integrated framework and library addressing this gap. THaMES offers an end-to-end solution for evaluating and mitigating hallucinations in LLMs, featuring automated test set generation, multifaceted benchmarking, and adaptable mitigation strategies. It automates test set creation from any corpus, ensuring high data quality, diversity, and cost-efficiency through techniques like batch processing, weighted sampling, and counterfactual validation. THaMES assesses a model's ability to detect and reduce hallucinations across various tasks, including text generation and binary classification, applying optimal mitigation strategies like In-Context Learning (ICL), Retrieval Augmented Generation (RAG), and Parameter-Efficient Fine-tuning (PEFT). Evaluations of state-of-the-art LLMs using a knowledge base of academic papers, political news, and Wikipedia reveal that commercial models like GPT-4o benefit more from RAG than ICL, while open-weight models like Llama-3.1-8B-Instruct and Mistral-Nemo gain more from ICL. Additionally, PEFT significantly enhances the performance of Llama-3.1-8B-Instruct in both evaluation tasks."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2503.21676",
+      "title": "How do language models learn facts? Dynamics, curricula and hallucinations",
+      "authors": "Nicolas Zucchet, J\u00f6rg Bornschein, Stephanie Chan, Andrew Lampinen, Razvan Pascanu, et al.",
+      "year": 2025,
+      "citations": 0,
+      "venue": "arXiv (cs.CL)",
+      "url": "http://arxiv.org/abs/2503.21676",
+      "abstract": "Large language models accumulate vast knowledge during pre-training, yet the dynamics governing this acquisition remain poorly understood. This work investigates the learning dynamics of language models on a synthetic factual recall task, uncovering three key findings: First, language models learn in three phases, exhibiting a performance plateau before acquiring precise factual knowledge. Mechanistically, this plateau coincides with the formation of attention-based circuits that support recall. Second, the training data distribution significantly impacts learning dynamics, as imbalanced distributions lead to shorter plateaus. Finally, hallucinations emerge simultaneously with knowledge, and integrating new knowledge into the model through fine-tuning is challenging, as it quickly corrupts its existing parametric memories. Our results emphasize the importance of data distribution in knowledge acquisition and suggest novel data scheduling strategies to accelerate neural network training."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2007.06081",
+      "title": "VAFL: a Method of Vertical Asynchronous Federated Learning",
+      "authors": "Tianyi Chen, Xiao Jin, Yuejiao Sun, Wotao Yin",
+      "year": 2020,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2007.06081",
+      "abstract": "Horizontal Federated learning (FL) handles multi-client data that share the same set of features, and vertical FL trains a better predictor that combine all the features from different clients. This paper targets solving vertical FL in an asynchronous fashion, and develops a simple FL method. The new method allows each client to run stochastic gradient algorithms without coordination with other clients, so it is suitable for intermittent connectivity of clients. This method further uses a new technique of perturbed local embedding to ensure data privacy and improve communication efficiency. Theoretically, we present the convergence rate and privacy level of our method for strongly convex, nonconvex and even nonsmooth objectives separately. Empirically, we apply our method to FL on various image and healthcare datasets. The results compare favorably to centralized and synchronous FL methods."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2303.15563",
+      "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+      "authors": "Alejandro Guerra-Manzanares, L. Julian Lechuga Lopez, Michail Maniatakos, Farah E. Shamout",
+      "year": 2023,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2303.15563",
+      "abstract": "Machine Learning (ML) has recently shown tremendous success in modeling various healthcare prediction tasks, ranging from disease diagnosis and prognosis to patient treatment. Due to the sensitive nature of medical data, privacy must be considered along the entire ML pipeline, from model training to inference. In this paper, we conduct a review of recent literature concerning Privacy-Preserving Machine Learning (PPML) for healthcare. We primarily focus on privacy-preserving training and inference-as-a-service, and perform a comprehensive review of existing trends, identify challenges, and discuss opportunities for future research directions. The aim of this review is to guide the development of private and efficient ML models in healthcare, with the prospects of translating research efforts into real-world settings."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2207.02337",
+      "title": "Federated and Transfer Learning: A Survey on Adversaries and Defense Mechanisms",
+      "authors": "Ehsan Hallaji, Roozbeh Razavi-Far, Mehrdad Saif",
+      "year": 2022,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2207.02337",
+      "abstract": "The advent of federated learning has facilitated large-scale data exchange amongst machine learning models while maintaining privacy. Despite its brief history, federated learning is rapidly evolving to make wider use more practical. One of the most significant advancements in this domain is the incorporation of transfer learning into federated learning, which overcomes fundamental constraints of primary federated learning, particularly in terms of security. This chapter performs a comprehensive survey on the intersection of federated and transfer learning from a security point of view. The main goal of this study is to uncover potential vulnerabilities and defense mechanisms that might compromise the privacy and performance of systems that use federated and transfer learning."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2607.08595",
+      "title": "Federated Deep Learning for Privacy-Preserving Cardiovascular Disease Risk Prediction",
+      "authors": "Hyunho Mo, Djura Smits, Mahlet A. Birhanu, Maarten J. G. Leening, Daniel Bos, et al.",
+      "year": 2026,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2607.08595",
+      "abstract": "Cardiovascular disease risk prediction models often rely on data from a single institution or centrally pooled datasets. Extending these models across institutions could be limited by privacy regulations and constraints on sharing patient-level data. Federated learning enables collaborative model development without transferring sensitive patient data, but its application in healthcare remains challenging because datasets often differ in size, population characteristics, and outcome definitions. In this study, we present a federated deep learning approach for privacy-preserving cardiovascular disease risk prediction that integrates two population-based cohorts with different characteristics: Lifelines, including 148,230 participants meeting the study inclusion criteria with self-reported outcomes, and the Rotterdam Study, including a smaller cohort of 10,155 participants with digitally linked clinical outcomes. Model performance was primarily evaluated on the Rotterdam Study because of its complete follow-up. Deep survival models trained using federated learning achieved higher predictive performance than models trained locally without federation. For the Rotterdam Study, the C-statistic increased from 0.728 (95% CI: 0.717-0.739) to 0.739 (95% CI: 0.728-0.749). For Lifelines, the C-statistic increased from 0.783 (95% CI: 0.775-0.791) to 0.787 (95% CI: 0.780-0.792). These findings suggest that federated deep learning across heterogeneous cohorts can improve cardiovascular disease risk prediction while preserving the privacy of individual-level patient data."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/1907.09173",
+      "title": "FedHealth: A Federated Transfer Learning Framework for Wearable Healthcare",
+      "authors": "Yiqiang Chen, Jindong Wang, Chaohui Yu, Wen Gao, Xin Qin",
+      "year": 2019,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/1907.09173",
+      "abstract": "With the rapid development of computing technology, wearable devices such as smart phones and wristbands make it easy to get access to people's health information including activities, sleep, sports, etc. Smart healthcare achieves great success by training machine learning models on a large quantity of user data. However, there are two critical challenges. Firstly, user data often exists in the form of isolated islands, making it difficult to perform aggregation without compromising privacy security. Secondly, the models trained on the cloud fail on personalization. In this paper, we propose FedHealth, the first federated transfer learning framework for wearable healthcare to tackle these challenges. FedHealth performs data aggregation through federated learning, and then builds personalized models by transfer learning. It is able to achieve accurate and personalized healthcare without compromising privacy and security. Experiments demonstrate that FedHealth produces higher accuracy (5.3% improvement) for wearable activity recognition when compared to traditional methods. FedHealth is general and extensible and has the potential to be used in many healthcare applications."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2211.07893",
+      "title": "Federated Learning for Healthcare Domain - Pipeline, Applications and Challenges",
+      "authors": "Madhura Joshi, Ankit Pal, Malaikannan Sankarasubbu",
+      "year": 2022,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2211.07893",
+      "abstract": "Federated learning is the process of developing machine learning models over datasets distributed across data centers such as hospitals, clinical research labs, and mobile devices while preventing data leakage. This survey examines previous research and studies on federated learning in the healthcare sector across a range of use cases and applications. Our survey shows what challenges, methods, and applications a practitioner should be aware of in the topic of federated learning. This paper aims to lay out existing research and list the possibilities of federated learning for healthcare industries."
+    },
+    {
+      "openalex_id": "http://arxiv.org/abs/2611.06064",
+      "title": "Learning From Static Context in Federated Time Series Forecasting",
+      "authors": "Viktor Walter, Andreas Wagner, Fabian Stricker",
+      "year": 2026,
+      "citations": 0,
+      "venue": "arXiv (cs.LG)",
+      "url": "http://arxiv.org/abs/2611.06064",
+      "abstract": "Time series forecasting is shifting from locally trained, per-series models to global models trained across many heterogeneous series, which requires learning what sets the series apart. When the raw data cannot be centralized, such a global model is trained with federated learning (FL), one client per data owner. State-of-the-art forecasters such as the Temporal Fusion Transformer (TFT) tell series apart through a static input that describes each series and does not change over time. In the special case of a federated setting where each client holds a single series, this static input is constant within each client and varies only across clients. We ask whether a federated TFT can learn from it. Per-batch FedAdam, which aggregates gradients after every batch, uses the static input almost as well as central training, whereas communication-efficient schemes with local epochs (FedAvg, FedAdam+Prox) extract far less from it and gain nothing significant on either application dataset. At the same local computation, an Adam-compatible SCAFFOLD keeps the static pathway responsive on wind power and gains significantly there. On building energy its error still drops, but the static pathway falls silent, so drift and communication frequency cannot be fully separated as the cause. Only per-batch FedAdam matches or beats the per-client local models across all datasets. We confirm the effect on building-energy meter data, a wind-power dataset, and a controlled synthetic dataset. The loss is not specific to the TFT: on the synthetic and the wind data two further architectures with different static-conditioning mechanisms show it as well."
+    }
+  ],
+  "queries": [
+    {
+      "query": "large language models for clinical diagnosis and medical question answering",
+      "relevant": [
+        "http://arxiv.org/abs/2307.12114",
+        "http://arxiv.org/abs/2501.07653",
+        "http://arxiv.org/abs/2412.01233"
+      ],
+      "notes": "Papers whose main contribution is applying or evaluating LLMs on clinical/medical tasks.",
+      "relevant_titles": [
+        "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+        "Large Language Models for Interpretable Mental Health Diagnosis",
+        "Best Practices for Large Language Models in Radiology"
+      ]
+    },
+    {
+      "query": "retrieval augmented generation to reduce hallucination in question answering",
+      "relevant": [
+        "http://arxiv.org/abs/2506.22486",
+        "http://arxiv.org/abs/2409.11353"
+      ],
+      "notes": "Papers that build or evaluate retrieval-grounded generation and report hallucination effects.",
+      "relevant_titles": [
+        "Hallucination Detection with Small Language Models",
+        "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models"
+      ]
+    },
+    {
+      "query": "hallucination detection and mitigation in large language models",
+      "relevant": [
+        "http://arxiv.org/abs/2310.00259",
+        "http://arxiv.org/abs/2506.22486",
+        "http://arxiv.org/abs/2403.18802",
+        "http://arxiv.org/abs/2409.11353",
+        "http://arxiv.org/abs/2503.21676"
+      ],
+      "notes": "Papers centred on measuring, detecting or reducing factually wrong LLM output.",
+      "relevant_titles": [
+        "AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models",
+        "Hallucination Detection with Small Language Models",
+        "Long-form factuality in large language models",
+        "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+        "How do language models learn facts? Dynamics, curricula and hallucinations"
+      ]
+    },
+    {
+      "query": "fairness and bias evaluation in medical imaging AI",
+      "relevant": [
+        "http://arxiv.org/abs/2311.02115"
+      ],
+      "notes": "Only one paper in the corpus audits subgroup performance disparities in medical imaging models.",
+      "relevant_titles": [
+        "Towards objective and systematic evaluation of bias in artificial intelligence for medical imaging"
+      ]
+    },
+    {
+      "query": "federated learning for privacy-preserving healthcare",
+      "relevant": [
+        "http://arxiv.org/abs/2303.15563",
+        "http://arxiv.org/abs/2607.08595",
+        "http://arxiv.org/abs/1907.09173",
+        "http://arxiv.org/abs/2211.07893"
+      ],
+      "notes": "Healthcare-specific federated or privacy-preserving learning papers; general FL theory papers are excluded.",
+      "relevant_titles": [
+        "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+        "Federated Deep Learning for Privacy-Preserving Cardiovascular Disease Risk Prediction",
+        "FedHealth: A Federated Transfer Learning Framework for Wearable Healthcare",
+        "Federated Learning for Healthcare Domain - Pipeline, Applications and Challenges"
+      ]
+    },
+    {
+      "query": "explainable AI for clinical decision support",
+      "relevant": [
+        "http://arxiv.org/abs/2501.07653",
+        "http://arxiv.org/abs/2304.04780",
+        "http://arxiv.org/abs/2410.11896"
+      ],
+      "notes": "Papers about making model reasoning inspectable in a clinical or high-stakes diagnostic setting.",
+      "relevant_titles": [
+        "Large Language Models for Interpretable Mental Health Diagnosis",
+        "A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?",
+        "Study on the Helpfulness of Explainable Artificial Intelligence"
+      ]
+    },
+    {
+      "query": "deep learning for medical image segmentation",
+      "relevant": [
+        "http://arxiv.org/abs/2407.03548",
+        "http://arxiv.org/abs/1803.08691",
+        "http://arxiv.org/abs/2101.02323"
+      ],
+      "notes": "Papers whose task is segmentation of medical images; generation, registration and report mining are excluded.",
+      "relevant_titles": [
+        "HiDiff: Hybrid Diffusion Framework for Medical Image Segmentation",
+        "Deep learning and its application to medical image segmentation",
+        "Diminishing Uncertainty within the Training Pool: Active Learning for Medical Image Segmentation"
+      ]
+    },
+    {
+      "query": "pre-trained clinical language models for named entity recognition",
+      "relevant": [
+        "http://arxiv.org/abs/2307.12114",
+        "http://arxiv.org/abs/2302.04725",
+        "http://arxiv.org/abs/2210.12770"
+      ],
+      "notes": "Papers evaluating BERT-family or instruction-tuned models on clinical NLP tasks including NER.",
+      "relevant_titles": [
+        "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+        "Lightweight Transformers for Clinical Natural Language Processing",
+        "Exploring the Value of Pre-trained Language Models for Clinical Named Entity Recognition"
+      ]
+    },
+    {
+      "query": "extracting labels from radiology reports with language models",
+      "relevant": [
+        "http://arxiv.org/abs/2412.01233",
+        "http://arxiv.org/abs/1905.02283"
+      ],
+      "notes": "Papers about language processing of radiology reports, including the caveats of automatic labelling.",
+      "relevant_titles": [
+        "Best Practices for Large Language Models in Radiology",
+        "Caveats in Generating Medical Imaging Labels from Radiology Reports"
+      ]
+    },
+    {
+      "query": "long-form factuality benchmarks and automated evaluation of generated text",
+      "relevant": [
+        "http://arxiv.org/abs/2310.00259",
+        "http://arxiv.org/abs/2403.18802",
+        "http://arxiv.org/abs/2409.11353"
+      ],
+      "notes": "Papers that propose benchmarks, datasets or tooling for evaluating factual correctness of generated text.",
+      "relevant_titles": [
+        "AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models",
+        "Long-form factuality in large language models",
+        "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models"
+      ]
+    }
+  ]
+}
